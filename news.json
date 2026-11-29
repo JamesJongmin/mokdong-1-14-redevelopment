@@ -1,10 +1,56 @@
 {
-  "generated_at": "2026-11-28T12:47:50+09:00",
+  "generated_at": "2026-11-29T11:55:16+09:00",
   "window_days": 30,
-  "count": 144,
+  "count": 153,
   "items": [
     {
-      "title": "\"새 아파트 받고 4억 받는다고?\"…집주인들 조용히 웃는 동네 [이슬기의 새집다오] - 한국경제",
+      "title": "경쟁수주 기대감 큰 목동11단지, GS건설도 참전하나 - 미디어펜",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WdDRZVTlfcGxTbTdTbTV1bS1OOE9FMDJwZXZqUzJjdFVydFAxX2hyZ3RKckpIUkRuUzdUZElTaVc1MEFEeU1JY0JtVkpoUWhsQnd6c9IBWEFVX3lxTE1zd3VMSC1rejR5U2NUUFBnVGM5ci14Z3pnTVI0VWZoZHQxeVBBcm9XZmVsXzVwWHRjc2xaM1VSUmFITzhxVHF1UDBPQkpjNXhidHhQSlFSSkw?oc=5",
+      "source": "미디어펜",
+      "published": "2026-11-29T09:36:11+09:00",
+      "complexes": [
+        11
+      ]
+    },
+    {
+      "title": "'선물 보따리' 대우건설, 목동8 사업조건 셈법은…자신감 내비쳤다 - 하우징워치",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DOUFmNjREaURYY1lydXk4M2ZiSF96QnNNMmNUVUpfOHd5cUczdEViVDRXTFNGQTFXY01vM2YwU1JwX3FWb0FSMjRYYUpHQjRXOFpPdFY1eGlFZ09wblZCVExNakJLMWxl?oc=5",
+      "source": "하우징워치",
+      "published": "2026-11-29T08:58:18+09:00",
+      "complexes": []
+    },
+    {
+      "title": "목동 2만가구 늘어나는데…교통·교육 인프라 확충 숙제[목동의 미래③] - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YZkp0Si1YZEY3VlQzODRCNDNtLURKd0E4d2I3Z1VFLWR4WE9ESE8yOXVQMF9xTm00UURYTUhFVWU2TmhjM1duOUpGMmxUSTNNUmFHZFNyS1BQMEZ4eUVPV9IBeEFVX3lxTFAxUEU4WE9ld0hUTEFQenhuVVdnVnBDdEJ2dHNFNXVkWmlWdDkxTS1aMXdDcUxWYkVaY0R5TWJ0V1IzVUxKblJzWndnMGtsdGpaVXhqT0t6WjlRQmJ5ejFXakFUNVVQem92c3lYcE92SUEyZC1hckc2TA?oc=5",
+      "source": "뉴시스",
+      "published": "2026-11-29T07:30:00+09:00",
+      "complexes": [
+        1,
+        14
+      ]
+    },
+    {
+      "title": "재건축 잘될수록 부담금도 커지나…목동 14개 단지 '긴장'[목동의 미래②] - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBUFIyMXJUNk9fTTVPOXlIVmJkQ0lYZnRFTTN1Q092RmIxNEZUUEozenhHdXVKUGlDTjZzc09UaE1QU2ZYblRXT2Zacm1Rb09ka1k4R2VhbDBqX28tS3oxOdIBeEFVX3lxTE9GR2ZkUExOTTB4LWFlZGhKQ2VMWU41cXBPbzg5ejFjX1R5RTF3dG1aWE96V05Ca2xUenhIV3Y0Z21BLUZxNXlTa3lrTHBhLVpmSnJFVTQyd3FKVGhYZ0VxQVBnUUE2UHJZUEVyLUFsRzgwclBDaFd0OQ?oc=5",
+      "source": "뉴시스",
+      "published": "2026-11-29T05:30:00+09:00",
+      "complexes": [
+        1,
+        10,
+        14
+      ]
+    },
+    {
+      "title": "목동 재건축 단지…낮은 용적률로 최대 4억 환급 : 부동산 - 재경일보",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55NEZyRnd1U2UyNEJaOVJVX0gwNmxKbmRiMS1iTUpOaWtURUJIN1ZmWDFGZkdFamloUmdUc0gwSkwyd1BQejZXQ0swQQ?oc=5",
+      "source": "재경일보",
+      "published": "2026-11-28T16:03:42+09:00",
+      "complexes": [
+        10
+      ]
+    },
+    {
+      "title": "\"새 아파트에 4억까지 받는다고?\"…집주인들 조용히 웃는 동네 [이슬기의 새집다오] - 한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CVVEtUzdwbW9aRHhjbmxfdEl0Z0RiaW1JNXJzTlVtY2JfNlBka0hodFVVdWNhbklMa3ZmODlfQ29KVEswWEtvTnJjZWJwaWRVQXJLZmhfUFBldw?oc=5",
       "source": "한국경제",
       "published": "2026-11-28T10:30:01+09:00",
@@ -32,7 +78,7 @@
       "source": "쿠키뉴스",
       "published": "2026-11-27T20:02:25+09:00",
       "complexes": [
-        7,
+        1,
         8,
         10,
         11,
@@ -47,19 +93,12 @@
       "complexes": []
     },
     {
-      "title": "목동3, 대형평형·상가 협상 연내 총력…27년 조합 설립에 쏠린 눈 - 하우징워치",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53TnBzLWNoVW5XN251QkJPMEJHeEc2Y0plYUpkOTIyUDJhWnpKU2pHdkhOd1dhVmIxY0trRVFvTzN4WmZBUVd5WEl5TWdZOVpQcjZ3NHN4dTNMbklxWW9NZzVFam05QkM5?oc=5",
-      "source": "하우징워치",
-      "published": "2026-11-27T15:06:15+09:00",
-      "complexes": []
-    },
-    {
-      "title": "목동9단지아파트 재건축사업 상가 감정평가법인(제1호) 선정 입찰공고 - 한국주택경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWeEF1UEhhSkwzODVpZjhHb3JocDBuY1NOMzVUMm13aVBPYWV2Z0R6NDB4azlvRkFfenBjX0ltcE5teXd0T25KdHhwMDVyVFR4YTRhV0xhekhhZ3JuU1o1djZRSUhKeFM1?oc=5",
-      "source": "한국주택경제신문",
-      "published": "2026-11-27T13:35:34+09:00",
+      "title": "[하우징타임즈TV]목동4단지재건축, 1차 시공자 선정 유찰 속 현대건설 품을 듯 - 하우징타임즈",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSVEx2MGF6WWxLMTVTZ2RfbVlsY3ZXdFR4bzlUNERNTVpneDBNNWhidVpDTGlOUmprY0Z5WUpxTnNIMlJINE1jblBwRG9QdXBkakF1UEduVmlyYk9uUjFlTUNtckd3RG1sUVVzMWFCMmU?oc=5",
+      "source": "하우징타임즈",
+      "published": "2026-11-27T13:50:00+09:00",
       "complexes": [
-        9
+        4
       ]
     },
     {
@@ -106,6 +145,15 @@
       ]
     },
     {
+      "title": "목동12단지 재건축 시공사 GS건설 선정… 2,810가구, 최고 41층 규모 예고 - 리얼캐스트",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3QmNzdFBWSUxta2h6WHpvYTdoaUpaNUpMYmhPSi1aV3JpTkFfX2N0eDY4NVVPclBJQ0ZHbUo0NGpsZEZvbk1vUDNkQm0tRWZRZkpudXJxS2x6MmJXcTIxT3FnVE4tT2FJ0gFsQVVfeXFMUDlZd2pSQ3FjV1VGQzdwOURzYzBnb0VUYnB5dkZoQnZSREk2NFZsd1A5TDFGNWVGeUJfX3NYc0Vwa3FCbzBYOUZjMHJ4TjVncmgwbnkzbVNQOXpLVDdMZjZQd2M5V3pyYXVlNm1k?oc=5",
+      "source": "리얼캐스트",
+      "published": "2026-11-27T08:45:00+09:00",
+      "complexes": [
+        12
+      ]
+    },
+    {
       "title": "[마켓+]목동 재건축 수주전 본격화…3조원대 7단지 입찰 돌입 - 비즈니스플러스",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yS0w1c1U5UWxGVFRyNllmVUg5UFhHR3JWbE1NNmMxRFU2a1JGQmRoQ1dxN2l4VXAtZEl4NXZjTU9WNTBQaDMwakVXM1pXdy1KczNkcnhrS0ZDN2VfVEgtNktvclk2QXdBNnJTSG1VWQ?oc=5",
       "source": "비즈니스플러스",
@@ -130,15 +178,6 @@
       "published": "2026-11-26T18:08:58+09:00",
       "complexes": [
         12
-      ]
-    },
-    {
-      "title": "현대건설 '1.6조' 목동4단지 2차 현설 단독 참석…수주 유력 - 한국아이닷컴",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80TWtvYXVCckJiaXJFZzFZQ2hNYWoxRG9qQnUzTlVtRU1iN19CR3FWMktUMXlvUlJKd1hiUTd2eFdGc0ptMmNWTnZnb0t3bnNlMHotNm11NkR4TmZicWcyNEZ4bFdRZGtFMjAw0gFvQVVfeXFMTnpxLVp3LW1GOHZENFFSOUt3cmRGN29rRW81Q2dKSzJSZXF3VjF1VUV1di1aM1ZDSV9YMEFZT2Fic3IxdHZlOERXOS1mNGRJNlZvdHRHalk4OU1ZVzJUNVhXbmdRYURBdHNZMHV4LWxV?oc=5",
-      "source": "한국아이닷컴",
-      "published": "2026-11-26T17:34:37+09:00",
-      "complexes": [
-        4
       ]
     },
     {
@@ -188,6 +227,15 @@
       ]
     },
     {
+      "title": "[압·여·목·성 신지형도] 목동7단지 시공사 선정 착수…목동 첫 경쟁입찰 성사 주목 - 블로그",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Yajk4VjNzRFRMTFBrU2dCa1lDMnVzb2ltR1hXSkVLMWd4NTNCMkNwWEp4OFlHdGhyS1pWZXRMZFRCdk1Zd0dSZzZTU0laNzJjQXFEMm9xRjJkMGtrSkNyTHRLMmsta2Q0REZhVW5PZVRGUVZPMWt1Szhjd3JUaEU?oc=5",
+      "source": "블로그",
+      "published": "2026-11-26T15:28:29+09:00",
+      "complexes": [
+        7
+      ]
+    },
+    {
       "title": "목동4단지 2차 현설도 현대건설만 참석…수의계약 수순 - 뉴시스",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NcEloa3JDRnlKLVlXSDcyODMtUXdCczR3b25ySmZWN29mQnpQcUFCUUtwemNyWFNMMlhDVjNPVGd0Z2htSlhfWUJvQ2tCNzFKMFBna3lwdjBqeHBFdVZuZtIBeEFVX3lxTE52U0laLUpoVXVhODhTSS1jTEtadVlBMFR5SnU0ZWFZdTVNUFNKLVZiNmg1RDhXbnYzazdQWEI3Y3o0OWgxeWt0S2NIbmdvazY1QlB0WUxhSVZQWDRWRUl1MF9Kb015dGQ5SWFYeU53UUhfRE80bVV4ag?oc=5",
       "source": "뉴시스",
@@ -218,7 +266,7 @@
       "source": "인사이트",
       "published": "2026-11-26T14:31:29+09:00",
       "complexes": [
-        7
+        3
       ]
     },
     {
@@ -235,15 +283,6 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRSVRfVXl5RHd3NmhkTXQ3QTN2Sl92a3JWbWlqNXlVbEFNeDRhUWpab2JEYVlaWHdkUjY2akZieTZxM2trQ0dWNlJUVkZ0MW95NjdCMzh3?oc=5",
       "source": "헤럴드경제",
       "published": "2026-11-26T11:20:12+09:00",
-      "complexes": [
-        8
-      ]
-    },
-    {
-      "title": "대우건설, 목동8단지에 강수 '분양수입금 내 기성불' - 프라임경제",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vZnFRYmoyMmtiT2xULWxrVEhpNzVGSGltYXRNeHVHbHljSTRLdE41bE03cmsySUpOZTRNSE1WNnZqQ1pwZFRzbmlsajIzZ215TVFvZHVSOXc1bGtQcURvT0JJa3BzbXd0WFVmeUhpUVRyZw?oc=5",
-      "source": "프라임경제",
-      "published": "2026-11-26T11:11:26+09:00",
       "complexes": [
         8
       ]
@@ -268,6 +307,13 @@
     },
     {
       "title": "[톡톡! 부동산] 경쟁 없는 재입찰에 두 달 허비…재건축 속도 높인다 - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DZkFjSmFMN3Btbkd5ekNjREtQWG5CR3AwMHYxaDREc0J6a1Y0M2c5OEh6RDhQcmlkNERCak5VdnZKWE5MVXc2VEZ2LWJDMnMtLWJ0Wm5zVXk3YmNEMENITlVnc0lacWxOUXFDaEVpZkdTbFZKRWNr0gF3QVVfeXFMTkNmQWNKYUw3cG1uR3l6Q2NES1BYbkJHcDAwdjFoNERzQnprVjQzZzk4SHpEOFByaWQ0REJqTlV2dkpYTkxVdzZURnYtYkMycy0tYnRabnNVeTdiY0QwQ0hOVWdzSVpxbE5RcUNoRWlmR1NsVkpFY2s?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-11-26T09:52:06+09:00",
+      "complexes": []
+    },
+    {
+      "title": "[톡톡! 부동산] 경쟁 없는 재입찰에 두 달 허비…재건축 속도 높인다 - 핀포인트뉴스",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8waEdLQjF5OXlCbDd6WmpZQjRkNUhtNE1fTzJEbUctV2MtM2F0a3JJempOaDFRSzRTRUowaFQ2X25laE5QR2lTSnRoMHVfMDNTcEhCMnZHVU5mNzlWeHhEQ3Nmc3FERlNuNUdCNFQwN1NmWGPSAXdBVV95cUxOQ2ZBY0phTDdwbW5HeXpDY0RLUFhuQkdwMDB2MWg0RHNCemtWNDNnOThIekQ4UHJpZDREQmpOVXZ2SlhOTFV3NlRGdi1iQzJzLS1idFpuc1V5N2JjRDBDSE5VZ3NJWnFsTlFxQ2hFaWZHU2xWSkVjaw?oc=5",
       "source": "핀포인트뉴스",
       "published": "2026-11-26T09:50:10+09:00",
@@ -287,7 +333,18 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xYmxRSmRmTko1bGJuNTBucnpMVDVfZlFIWVBYY1g1TGJpSXd2RWdncGUtY2NpMjZLTnFTV1pwZXluX0htSGszVVVmaE5sT1JScENuQzF2eEZzUlgtTnBjN9IBeEFVX3lxTFBGUW5FZWY5di1xNGd1MHFDTHQ3elJBa21IdUstVzhWMVJaOTh1Z2g4aE5JTUVBYWFmc1ZRRnZuRFlUUTNDRTIzT3F0cEg2eEgwcE1jSm9oajRKbTBzU0NfWThTc08yM25VUVEtbFZ4bUw1ekl4WGd3Rg?oc=5",
       "source": "뉴시스",
       "published": "2026-11-26T05:30:00+09:00",
-      "complexes": []
+      "complexes": [
+        3
+      ]
+    },
+    {
+      "title": "‘공사비 3조원’ 목동7단지 입찰 공고…시공사 선정 본격화 - 대한경제",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6ZDI4UWJkb3JKNVJCUFp4aFFIeFoyNENzYkM2MVB1Nm9NM2VySzFJY3VHdXNkTFFYXzgzMm5kQXRqZG5GWG13V0ZpeG0tSFRHcVAzMl9yY1Y1YU9KOHgteHFubVd5MWU0RC05NnNTSmVPakE?oc=5",
+      "source": "대한경제",
+      "published": "2026-11-26T05:00:11+09:00",
+      "complexes": [
+        7
+      ]
     },
     {
       "title": "‘공사비 3조원’ 목동7단지 입찰 공고…시공사 선정 본격화 - 대한경제",
@@ -321,6 +378,13 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NNjA5VUNVWVdveU5BWlh6WVB0MGJuSmNNa2dfb2FEZk0tNWdhN0hjMzI1dzc1Mk55NmtXZXA4RGd4MDVlMzF3SzRRbmk4RVhIeXBwNmx3?oc=5",
       "source": "DealSite경제TV",
       "published": "2026-11-25T17:22:22+09:00",
+      "complexes": []
+    },
+    {
+      "title": "목동 재건축 6곳서 경쟁 입찰 실종…단독 응찰 현대건설·GS건설 등 예정가 수준에 수주 - 뉴스워커",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzWGVMSjc0NERRTEdDT0RZS25qV29aS2xlMjVJOThaeVd5dERLS3lnM29KNXdRUDFtM1NNNTgzNG5vZVEtcGs1aThISjZRbTBER01GV19WYWlVU3hkR3VSaEdyQmRVSHRmTUc1WWFEbl_SAXRBVV95cUxONTYwM2VOWC00RXhtU1dXeU9VUmNrWlJTSHJnRTJPalgwSks0RHByQVpVak9kaTJQTWxlcjE0RUM4WF9QUUs1a0Jod0NZRXNZN3duN1pURjgwaUh1Wmw4MTBpU1MzckRydTYxanRhZUtLcG5PRA?oc=5",
+      "source": "뉴스워커",
+      "published": "2026-11-25T16:33:20+09:00",
       "complexes": []
     },
     {
@@ -424,33 +488,6 @@
       ]
     },
     {
-      "title": "‘3조553억원’ 목동7단지, 재건축 시공자 선정에 착수 - 한국주택경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVVDNVM3U1blNhZVoyQXVJUnVoREYtOVN4UWFqYVdlb2psQm1WcTk3ZERlTF9RZExRRExSaVdYRlFWQ2FJdzZfWFJ6c181aFE1cFZOdTVfanAwODl6eGhxYUFMNHdRSnBO?oc=5",
-      "source": "한국주택경제신문",
-      "published": "2026-11-25T10:30:40+09:00",
-      "complexes": [
-        7
-      ]
-    },
-    {
-      "title": "목동7단지아파트 재건축조합 시공자 선정 입찰공고 - 한국주택경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrbEtETkIxcXZBYUlvblR3SFJpOVhoSk85Rk9udGdfZ3J0NmN6Z095b1k1ZkdMZVN6SnduMllXTm10djl1UVRRTnk3Z29FSGxVLWl1bmRDR3U0di1USEE4bzBsTTA5MXdQ?oc=5",
-      "source": "한국주택경제신문",
-      "published": "2026-11-25T10:12:27+09:00",
-      "complexes": [
-        7
-      ]
-    },
-    {
-      "title": "목동7단지아파트 재건축정비사업 시공자 선정 - 하우징헤럴드",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FakxKQVFJQWtmYlhOaHZvUWVzLWpmT1JJVmlYMW42bWxRSm4xT3IxZ1pka0Y3NFRCSXdpTGV1MG1jcDNHMERwZjRWdUNOQlk0RXRlelFjSHBPVllxcUFnMkZJc2g5a1lKa3NXcEFkQjhPU28?oc=5",
-      "source": "하우징헤럴드",
-      "published": "2026-11-25T09:58:24+09:00",
-      "complexes": [
-        7
-      ]
-    },
-    {
       "title": "목동14단지, 통합심의 통과... 안양천·학교 품은 5,123가구 재건축 박차 - 하우징타임즈",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1U2dKM21FLTdKb0ZudHI1VW51Wmk4Ykd6VkxQdHNMa25rdjA3RmVpNXpvSjRRQjg2cHE0c1pWT3FFTUZCSk5JQ0VzWlFxdGVQdzY5Y2ZZN0tjc25aMTdST1VpZGhQVnN4Q0J5d1Z0Nzk?oc=5",
       "source": "하우징타임즈",
@@ -475,6 +512,13 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSEo0OHVPVzkxNDZZOTVhQ1B5NkpxMVY4X1RfMlNvVDNwWmhxSERjZUxLXzBTSWpmdUxRc0RuczhMWTktVXlLdmlVbXFSMDRSM0RTd3lQdWVqdDhRdkFwRk1mNHV2ZklrV3B3TGZFaVRackUzR28yckdvUkwydU1PN2dRQzJzYzFK?oc=5",
       "source": "조선일보",
       "published": "2026-11-25T06:41:40+09:00",
+      "complexes": []
+    },
+    {
+      "title": "[N2 포커스] 압구정·성수·여의도 끝났다…정비사업 수주전 '목동·송파'로 이동 - 뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIT19tWHhHUGlTcGxwSUxnYlY2YmVhY3NJMmRtQ2hIMGhSWGg3VFpTTXdjeGp2MUhZSjNqM0NTU1FJM0tmZnA3cUFzVHp5Wnc1QXVjRnFuWmg1d2JWTmc?oc=5",
+      "source": "뉴스투데이",
+      "published": "2026-11-25T06:34:55+09:00",
       "complexes": []
     },
     {
@@ -513,11 +557,21 @@
       "complexes": []
     },
     {
+      "title": "GS건설, 목동12단지 재건축 수주 배경은… 30조 원 목동 시장 공략 본격화 - 테크데일리",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rOGJvc0FNdlRqTUZPRVM3Y1owRkI4d1VZLTVYRGx0ZjN3a3ppWUVrWExsZUY4SFlyMFVPOXJubEZiMTI1RUt6Y2pnNVNQTHBrSUg1RlNoSUt1TFFianAwX3VTelhtTGJnOWxEM0Jn0gFyQVVfeXFMTjM5emFrd2FzTlNMOGVHWUk5NG1LVkRPV2E5QndtY3FYOFpPbFhqOHFlU0NrWkdwTnBBNDRUNEJkVzJGTm1QTDBxdmpmbDBOVGFfdHJRVDh1ajQzZjFGT1lpQ0VRUWlJQ1Z0RFM2U0xmRlhR?oc=5",
+      "source": "테크데일리",
+      "published": "2026-11-24T16:08:46+09:00",
+      "complexes": [
+        12
+      ]
+    },
+    {
       "title": "목동서 경쟁 입찰 나오나...셈법 복잡해진 목동 재건축 사업 - 더팩트",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44UGg2WldyUDd5T3IxeHZsT1dBV1VMWlBCMHlHd0ZNeVdOQjhZUUxabWZlOWJoRHJEZDU4V1l3QUFfdTVBSzM1S2l4dlRJeHB5SzdVaWdrbi1UQdIBVEFVX3lxTE1nVEpfWFZDdUh5TkRDSmxETGlqYjQ0ZUJLSXkyNDNCVGdkcG9WUkgtX3ptOHlJY0RJUjZsakw2M3NnSWdOYjd0WU51S1h0czZ4U194Sg?oc=5",
       "source": "더팩트",
       "published": "2026-11-24T15:57:30+09:00",
       "complexes": [
+        2,
         11,
         14
       ]
@@ -665,13 +719,6 @@
       ]
     },
     {
-      "title": "목동 재건축 첫 '자이'… GS, 1.8조 수주 - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MSkxhbzB4Rjd5UG9uUEUyTU9QRU1LRGpHckFQS0VycC1NbGRPR0FJZjhFeXctSmtWTi05SEJVVFlhWGZadnhwYVpiYnI1QlUzN1hOODVNeGs?oc=5",
-      "source": "매일경제",
-      "published": "2026-11-23T17:13:32+09:00",
-      "complexes": []
-    },
-    {
       "title": "[현장] ‘목동 재건축’ 첫 입성 노리는 대우건설…설계·금융조건 ‘승부수’ - 데일리한국",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEODc2ZlRCMlV4dmFNdmFUNGRaaExmVTdDb3Boc1c0Z29sWUFxcWtTUkFpNThKX285b040ejVDNUp2QVdiNi1XZlRnYUYwdVBGUEpjZG1IZEtqQVVIMUhmRHNQUmtyRHBETGdnV2xXSdIBc0FVX3lxTFBQeHo4ZzZ4djhCN01VNmVPRS1iVDNUMUo1T3pGNVFleVk4ZEY2aWZHdjhxbVZTb3JlUEdDVDJPc0o2QmNvdEJ1WFNUc1g4Z2tKZHJOaUw1ODF1czBMX2V2OGNYYjQ3dGY2c0JvdFdVTzAzWGc?oc=5",
       "source": "데일리한국",
@@ -708,24 +755,6 @@
       ]
     },
     {
-      "title": "[건설 Pick] GS건설, 목동12단지 재건축 시공권 확보 外 - 뷰어스",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04RzYwMjQ4ZFpHVUJaaWZmRXB5eDd4bi15MDRjZzUwZUwyOExmdnlwOXFYSFdDbEZqN010cDIwYkJTQ3RsZlY5VGF2bGgyN0xjSGhTRmFRYXI?oc=5",
-      "source": "뷰어스",
-      "published": "2026-11-23T16:53:49+09:00",
-      "complexes": [
-        12
-      ]
-    },
-    {
-      "title": "GS건설, 목동12단지 재건축 수주 - 하우징헤럴드",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DLXlqbXhuTXVDMjEzRE9DNjlNT2VHdVBrVE9uWnZZLXBPYW5WS2lQNVNXdGVPeG03cnVzbnpZellzUkpvZ3RYS19hM0ttUExPWGpWMTlXbExaakE0OUoyR29QNUhBOWhqZWFjemR3Y0YyU00?oc=5",
-      "source": "하우징헤럴드",
-      "published": "2026-11-23T16:52:13+09:00",
-      "complexes": [
-        12
-      ]
-    },
-    {
       "title": "[현장+] 대우건설, 목동8단지 홍보관 개관···특화 설계·금융 지원 승부수 - 서울파이낸스",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMTEJrSDFkU2kzTWsweXdHSjBRZGF1YTRETWFrWFRNTUZOZE5RNHFwQ09FcmJmZDdNVXl1ZGpnOTNadFhHZ1huWl9OVW9TWks4NjFFOUxTa2ZBcndmYWxPVUFDNE5rRTZiY2c?oc=5",
       "source": "서울파이낸스",
@@ -735,17 +764,19 @@
       ]
     },
     {
-      "title": "[르포]목동 첫 '써밋' 꽂는 대우건설 '파격조건 통했다' - 비즈워치",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oZ1FrOUs5eUx3U2M2dVFfUXBHdDAwTmZ1emtZMkdaUldRSGw3MjRyeHhuWmFHaVNfLU9oZHZKTFZpcS1mUUVFN1llR28tS0RuRnNGTVN3MFFzeXd5OTVfX21VMm40LXBuaDhPZXBwRkg?oc=5",
-      "source": "비즈워치",
-      "published": "2026-11-23T15:55:03+09:00",
-      "complexes": []
-    },
-    {
       "title": "\"공사비 갈등 없애 속도 낸다\"…대우건설, 목동8단지 수주 굳히기 - 뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kbmhQTnlyVzhUUTV3LXl6VWRST1lnVjJIYWlrSXdURmpfbTl6LVhmMVg5VXBhclVjRUMzM0JFX0pxbTRKTjVHSWJ3MGtvQWZvQ2QtS0hGR05QdFdEd0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxU1BNcm5MLXc3VDktSFB5TDR5eFZidUVWNjMzM0hpaDFkaVRDVmZEZ0Z6UmE1VlB2VktGVTR3LWREM19wMDE4OWpCYndjeFZYSFVZeXZTOC1OMXc?oc=5",
       "source": "뉴스투데이",
       "published": "2026-11-23T15:35:00+09:00",
+      "complexes": [
+        8
+      ]
+    },
+    {
+      "title": "대우건설, 목동8단지 수주 총력…‘써밋 디아보 목동’ 홍보관 개관 - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94U2dMQXV3RmZ0TnEtNm5tTzRLa0U4UTc4ODRkYnNDMEh5M1ItS09maU5zQkszamYzRl80Sjl5ck5MeWIzNGdCdHg1SmU0ZDNUVXhlTnd5Y24wdw?oc=5",
+      "source": "브릿지경제",
+      "published": "2026-11-23T15:03:00+09:00",
       "complexes": [
         8
       ]
@@ -779,6 +810,34 @@
       ]
     },
     {
+      "title": "목동 5·12·14단지 재건축 통합심의 통과… 최고 49층·1만1,863세대 공급 - 어반톡",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yLXd1ZXRaSi05N1M0alZUNUN1N2U3a2VlNDMyZk1oMXRhWTRuLTEwYU1LODhjNmhHZ1N6eXF4a1BUOWZpRGlybUc2V0lPQVVOQkxMSFNR?oc=5",
+      "source": "어반톡",
+      "published": "2026-11-21T11:28:49+09:00",
+      "complexes": [
+        14
+      ]
+    },
+    {
+      "title": "목동 5·12·14단지 재건축 통합심의 통과…1.1만가구 탈바꿈 - 동아일보",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zZmg5emJScmFSYm03OVR6cnFUTEVyZHdFSWVCcEFJazVlZTdJaklpeFhIMVUybWxVdnBrcGJhOXdKVDFUR2R5c0xqSGNydXJzakg5VGZCcjRMY1pTeVVvNHZ6Ukg5U3NNZlEzUlZ1QzdQUVpoblHSAWZBVV95cUxQdHVuTVZfTjZlT0NUOWFwQ1pSeWlxMzRXc3NzMklOWXY2Qk01d1pvd21OUUhIeVowR3ZtZ3lFVm0xT0h6SjNxTkk2dXhoOEdRR3FxWVhUM3g0bkhSS1h3OUZjSU9xaGc?oc=5",
+      "source": "동아일보",
+      "published": "2026-11-20T17:00:00+09:00",
+      "complexes": [
+        14
+      ]
+    },
+    {
+      "title": "목동 1.2만 가구 재건축 심의 통과…내년 수주전 돌입 - 에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vSEgwWU4xR2NFLUE2VWxuZmE2Ul9ZYnZua3RGUUZYS1VlR2tUY1Axel8zeXRDRjh6TXBPWVYycmdfVHlHV0t6S3BJVFZzZHZCRkFDd1k5MTF3ckk?oc=5",
+      "source": "에너지경제신문",
+      "published": "2026-11-20T17:00:00+09:00",
+      "complexes": [
+        7,
+        12
+      ]
+    },
+    {
       "title": "[목동 수주전, 진짜 전쟁터는 어디⑤] '1.9조' 목동1단지에 삼성·DL·포스코 눈독…3파전 성사되나 - 데일리한국",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BVXo5dFFlMk5zd1p6RHlvSlFIZHpBbmhUa3ZqMENSc0xRYjk0eTZEbnZzaXVVTFVlTTVCWU9ralVrbXFZUzBtdUMtWFpsSDZyY2hUWTRXYzFrN0VCeEEzTE5DUERia3Z0TVNPQ1dFVdIBc0FVX3lxTE1lUnlFYVlpVjgyX3Z1b0VfTkFyakgxVU1lQ1RJa2t1UTVEbWh6d3hGVC1sMFVQUkZyUHhCeUtHa3lZT2N5ejVxbDZ5MnRsdm93ZWZjUGd4LXN5SHcwdlRxMWNuWC1rZlhlenpLQ1BPcVVtVm8?oc=5",
       "source": "데일리한국",
@@ -797,18 +856,18 @@
       ]
     },
     {
-      "title": "목동 5·12·14단지 재건축 통합심의 통과…1.1만가구 탈바꿈 - 동아일보",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zZmg5emJScmFSYm03OVR6cnFUTEVyZHdFSWVCcEFJazVlZTdJaklpeFhIMVUybWxVdnBrcGJhOXdKVDFUR2R5c0xqSGNydXJzakg5VGZCcjRMY1pTeVVvNHZ6Ukg5U3NNZlEzUlZ1QzdQUVpoblHSAWZBVV95cUxQdHVuTVZfTjZlT0NUOWFwQ1pSeWlxMzRXc3NzMklOWXY2Qk01d1pvd21OUUhIeVowR3ZtZ3lFVm0xT0h6SjNxTkk2dXhoOEdRR3FxWVhUM3g0bkhSS1h3OUZjSU9xaGc?oc=5",
-      "source": "동아일보",
-      "published": "2026-11-20T10:22:54+09:00",
+      "title": "목동 5·12·14단지 재건축 통합심의 돌파…1만1800가구 짓는다 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JdmxuY0tuZW05T0tqWXc0dndjM19kWlotNzY3cFp1Wlo1bDkwRXdDMlZyclU4NERCS0ZZSnRsQm4yZDgtQUl4eVB6MHR2V3QzTE8xQ19VUkZzOUYz?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-11-20T10:00:00+09:00",
       "complexes": [
         14
       ]
     },
     {
-      "title": "목동 5·12·14단지 재건축 통합심의 돌파…1만1800가구 짓는다 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JdmxuY0tuZW05T0tqWXc0dndjM19kWlotNzY3cFp1Wlo1bDkwRXdDMlZyclU4NERCS0ZZSnRsQm4yZDgtQUl4eVB6MHR2V3QzTE8xQ19VUkZzOUYz?oc=5",
-      "source": "뉴스핌",
+      "title": "목동 5·12·14단지 재건축 통합심의 통과⋯1만1863가구 공급 - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yYWZ5LTQwc3RubDR1bDNPdERHSWJZLXdnT3QwSjhLRjB6Z09nWXBzRTM4NGoyVFN1TjZnSFFZeEw5eENQRDVRbVFOS0k3TXo2dUJqTA?oc=5",
+      "source": "이투데이",
       "published": "2026-11-20T10:00:00+09:00",
       "complexes": [
         14
@@ -845,16 +904,26 @@
       "title": "목동 재건축, 연말 인허가 속도전…6단지 이어 후속 단지도 본격화 - 아주경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KdTl5MFQyYm1ZS1lZZ3ZGdl9VVE03NW1CMVhlYW41cXZUWElvaGgtd1cyNTJiUGd3b1J1aUwwaWd2VlJubldTbGRmZF9SalN2azZ1UWNXOHplQdIBWEFVX3lxTE1LOUszenVYQS1HRzEtRENZamVZNUVPT2RuVkYxenBuSXh1aGR1a25HZG1vOTZMZDlMd0M2Tm9yWFNsQkdzV0QxeW9WdG1yN2FJbnlzTzhQVHA?oc=5",
       "source": "아주경제",
-      "published": "2026-11-19T15:32:14+09:00",
+      "published": "2026-11-19T17:00:00+09:00",
       "complexes": [
         6
       ]
     },
     {
-      "title": "[정비사업 스케치] 목동4단지 고급화 요구에 '설계 변경'…현대건설만 응찰 - Daum",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sZGVObXFScXlEUmdLZ0RKMmRaczNteXhlRTltc3VCNHF3M3J3QkJqRk02MURMaUlPWWcxWGJpSlJrMmwzWkNYMmczZTJJRGM4NW0yZ0tfdHRnNjBFWjhNUnhKbXFQdGNrWXc?oc=5",
-      "source": "Daum",
-      "published": "2026-11-17T17:36:56+09:00",
+      "title": "8곳 두고 목동 수주전 2라운드…롯데·포스코·현산 '사활' - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93S3c2SEhmSGxSa1F5a2dOb2ZaNzVrcG5ZNkRZdHQ2OEU5bk5qbjk3WUxpYy1DYVhRazAydTdNZmNfdXQ1Y2F5cV96dEtHOHFJaE5uWl95dEhJLUlOX0dhcdIBeEFVX3lxTFB4OFRxVHlHRjB4VHdvSVhvZHQycXVzXzRWV2N5Q1U1bDBQQjBJTzJSTXlMUWJPWVNtcWdtRTdjSXp4bk1lMjNwNFNRY2xrRnE1YTQtdlFnaEFGLTgtaFduRVlGRFliZXdSVTAyckRsbDNXZXNYYXMySw?oc=5",
+      "source": "뉴시스",
+      "published": "2026-11-19T17:00:00+09:00",
+      "complexes": [
+        2,
+        4
+      ]
+    },
+    {
+      "title": "30조 목동 재건축 수주전 '무경쟁'…6개 단지 줄줄이 단독 응찰 - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YbTNQOG95SmcwTmVNMGl3RGNYZlE0c2FzWFFnVjZ6Wl9MUjkxMGllS2hIRUdPWU93VVpQa0RBRkpsSEVxSXROdVhRRmFseTJmOThTMQ?oc=5",
+      "source": "이투데이",
+      "published": "2026-11-18T14:00:00+09:00",
       "complexes": [
         4
       ]
@@ -864,6 +933,51 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnLXBqUzBPSGlfSmZ0ODRJT2lvaGFsNUs2Q0Zkb2t0ZWhtMmk0U2xlSElVNFJoS0JUbjNKLVdqM0Zsei1Yc3doQUJQbWFleUNndkpobG4xWkI?oc=5",
       "source": "매일경제",
       "published": "2026-11-17T17:00:00+09:00",
+      "complexes": [
+        4
+      ]
+    },
+    {
+      "title": "[정비사업 스케치] 목동4단지 고급화 요구에 '설계 변경'…현대건설만 응찰 - Daum",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4xY1hvR0JBcVdHLUgtZmNZWTctUnJyVGtxbjBsd0ZlMHpPZWY1N2FGZmNRX1Q2ZmhkQzBNRlBaeFdfZk13S0E?oc=5",
+      "source": "Daum",
+      "published": "2026-11-17T17:00:00+09:00",
+      "complexes": [
+        4
+      ]
+    },
+    {
+      "title": "[정비사업 스케치] 목동4단지 고급화 요구에 '설계 변경'…현대건설만 응찰 - 블로터",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jQk9jR0FSVG4zeVZpdmRQZXU0U3d3ZzZMYWEwbnRfUmlKaGVCMFBvUmdzZi1kci1MZFVIazFDWFJvRGcyczVtUXdKYkRsdnktQ3ZBODREQmlCMGNDOXo1WGtWQzZXSk950gFsQVVfeXFMT083b1hvNGZRS0ZtaWtaTF9fdF9TdlViZXNJcW1mUjVTRWJ4d2tQMmp4Z1dKSnpNTVVmV1lhbG5BVzdMeGh4MmYybUtTYjR4dklEb1FxNWdOX1B2ZGk4RlVYbXpCWHNQS3ljVnFr?oc=5",
+      "source": "블로터",
+      "published": "2026-11-17T17:00:00+09:00",
+      "complexes": [
+        4
+      ]
+    },
+    {
+      "title": "목동4단지, 현대건설 단독 응찰로 유찰…1.6조 공사비 유지해 재공고 - 에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBya3gwNjdaTVpsb2xNSzk3b3hyWXpaRGtRcnV3SjJZdHZ6MHhkdS1uSTRFcjdHYkl6UGVUeHh2ODJRZjBkOEJ6dnhuX3g3dnVUb1ZzMG80WXk0TG8?oc=5",
+      "source": "에너지경제신문",
+      "published": "2026-11-16T17:00:00+09:00",
+      "complexes": [
+        4
+      ]
+    },
+    {
+      "title": "현대건설, 공사비 1조6000억 목동4단지 재건축 단독 입찰 - 뉴스락",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04NG95TTZtbXdlbFZGSWVQLXFneHhaaWRoRndmRmhCVTJXNEdOa1g5V1hXbEpkdWpCNVZ3UlZfRnhBR29SQ0tndXFjMHVFVV9jTllJTm1aRnZvNHlSRHNHd3FyWlZQTkJlMGhTMA?oc=5",
+      "source": "뉴스락",
+      "published": "2026-11-16T17:00:00+09:00",
+      "complexes": [
+        4
+      ]
+    },
+    {
+      "title": "목동4단지, 현대건설 단독 응찰…두 번째 '디에이치' 시동 - MTN 머니투데이방송",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tbVBpcVIwWkZ4UThxMVBlenFWc1RqaEo3ZGE4RXpuaXVxNW95clFySFFHRTlyazl1eTlqNGhuRjRpRllUVGYzeHlNQlE0a3dUSkdZX1JNNGZXVWthcWkw?oc=5",
+      "source": "MTN 머니투데이방송",
+      "published": "2026-11-16T17:00:00+09:00",
       "complexes": [
         4
       ]
@@ -903,18 +1017,9 @@
       "published": "2026-11-12T17:00:00+09:00",
       "complexes": [
         1,
-        8,
+        2,
         10,
         12
-      ]
-    },
-    {
-      "title": "30조원 목동 재건축 수주전 본격화…16일 4단지 입찰 '분수령' - 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTmpGWGFqOUU0Zjk0RXBQcEFfU3JBVFlhUzFrejU4Ym1BNDNyeERWV0d6bUVHVlM4dkozeEtlTVB2SWxPNEhRQXNWaDNxNl9GYWxueldVRGU2X3VSSEsydHQxWDlCQWpDbDBLVHpwb1hBQnE3RmdhWm5GQ3pUV3dwTEU3b3o0Njh6MlE?oc=5",
-      "source": "글로벌이코노믹",
-      "published": "2026-11-12T17:00:00+09:00",
-      "complexes": [
-        4
       ]
     },
     {
@@ -936,9 +1041,9 @@
       ]
     },
     {
-      "title": "목동13단지 재건축, 삼성물산 시공자 선정…‘목동 첫 래미안’ - 하우징헤럴드",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50NEVfaGcxemVIWDFKUUtmX1ZubG5VZndIM3pCay1scjVjMVJHMVdOeFJnOFpaNWh6ZHpqSWVDNVFsMlA2UlZGMEU0TGRoeEhicUE4M0h1UUxVRGJBekpMaFcySFhrOXBvX1Zad3o3aXNTRjA?oc=5",
-      "source": "하우징헤럴드",
+      "title": "서울 양천구(陽川區) · 목동 재건축 시공사 3곳 확정·2곳 우협 — 13단지 찬성 95.7%, 그래도 양천 지수는 올해 +7.64% 서울 19위 - 네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vZGtiWGlJYTk0TlVWdFhOVGJNbFNqRFRrT0xoeVdDVWNaeDYyOFlNMnlscDZqWHg3M3lHNkZWQy1wNDJVVDgxNkFMeDhNNVBoZ3Q3S1JCT1c0QzZyNDZMMUx3WUp6NnA3dzlFRURQSm9fS2V6MEc5RE51MGw?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
       "published": "2026-11-09T17:00:00+09:00",
       "complexes": [
         13
@@ -948,15 +1053,6 @@
       "title": "삼성물산, '2.3조' 목동13단지 재건축 시공사로 선정 - 연합인포맥스",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwb1VtTU5YMEVIQWtQUkQ3TDBvejRxS2plUVBXTzFxSHA4UEdCSFRzbmEzd3NKTUd4VjE4akdtREtiUWhLVnB1RlB5Rkl3QUVzTjlJQnpuS3BHbDRnQzFLbklqcmNxdFhhZjJJeWtlZWo?oc=5",
       "source": "연합인포맥스",
-      "published": "2026-11-09T17:00:00+09:00",
-      "complexes": [
-        13
-      ]
-    },
-    {
-      "title": "서울 양천구(陽川區) · 목동 재건축 시공사 3곳 확정·2곳 우협 — 13단지 찬성 95.7%, 그래도 양천 지수는 올해 +7.64% 서울 19위 - 네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vZGtiWGlJYTk0TlVWdFhOVGJNbFNqRFRrT0xoeVdDVWNaeDYyOFlNMnlscDZqWHg3M3lHNkZWQy1wNDJVVDgxNkFMeDhNNVBoZ3Q3S1JCT1c0QzZyNDZMMUx3WUp6NnA3dzlFRURQSm9fS2V6MEc5RE51MGw?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
       "published": "2026-11-09T17:00:00+09:00",
       "complexes": [
         13
@@ -990,6 +1086,15 @@
       ]
     },
     {
+      "title": "목동13단지 재건축, 삼성물산 시공자 선정…‘목동 첫 래미안’ - 하우징헤럴드",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50NEVfaGcxemVIWDFKUUtmX1ZubG5VZndIM3pCay1scjVjMVJHMVdOeFJnOFpaNWh6ZHpqSWVDNVFsMlA2UlZGMEU0TGRoeEhicUE4M0h1UUxVRGJBekpMaFcySFhrOXBvX1Zad3o3aXNTRjA?oc=5",
+      "source": "하우징헤럴드",
+      "published": "2026-11-09T17:00:00+09:00",
+      "complexes": [
+        13
+      ]
+    },
+    {
       "title": "목동에 래미안 '첫발'…13단지 시공사에 삼성물산 최종 선정 - 한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjLU5jWFpYNml4TGs5X0FzckdYQ3IwX0k0Tm1neW5icktfVmk3TVpOaURxVkxyQ3NBSlFiNnZYeHNUeWhYX0ItTkZLbDRnY2xZLVhVcTlvNkdiQQ?oc=5",
       "source": "한국경제",
@@ -999,9 +1104,9 @@
       ]
     },
     {
-      "title": "‘목동 홀수 단지’ 노린다던 삼성물산, 13단지 첫 수주…2조3760억 원 규모 - 동아일보",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94aGR3M281RndURzRGbUpUMklEUVNRRnhkM2s5SFM3M0FoNEtFSHNvSE04Y1Bqb2RWZng5aTg0cnV5NnN2LUpSV1NhdXBSaGVaOFBfbndfampWcGFscWhJVEh1ak1LRU00X05SZGJac21GalNzeGfSAWZBVV95cUxPYmxNSkZrb1otMHo1ckN0dzBtQTlPbnF1SVQ3TEs2YndfaHJZWG9pR21iR0JXWTNRelEzQmdqWm1qQVU1dXA5VXVYZTdYMzNod2JVQVBLSGdSbUstNWtxR0JPNGwtWmc?oc=5",
-      "source": "동아일보",
+      "title": "삼성물산, 목동13단지 시공사 선정…목동 첫 ＇래미안＇ - 한국경제TV",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wYTBKQWNDRFVDLVVPc1k3anVaVUJFNHlrTlpEMnhQeWlKQTd3QWdhSTB2RVBONFFTUjNnWEJWZjJ6czBad2dzQ240MU9Wd0s4dEJnZElhRFp3dHQ5N0ZTNjJKUW8yMzMwZEE3Vml0Y3B3NU9fWDNv?oc=5",
+      "source": "한국경제TV",
       "published": "2026-11-09T17:00:00+09:00",
       "complexes": [
         13
@@ -1027,18 +1132,18 @@
       ]
     },
     {
-      "title": "삼성물산, 13단지에 깃발… 목동신시가지 첫 진출 - 한국주택경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmcW93NHN0Q0NJR3VCRjZLam9qWUloOGFabjlQT2lHZ1RWUk5kbUJuTF9xTm1INFZSSlFyR0gxQ19LR3JYSlJEMDgyT2RlT0RyUkJLNmZmamx2NHQwVUZHSXVUNWYtUVVm?oc=5",
-      "source": "한국주택경제신문",
+      "title": "삼성물산, 목동13단지 재건축 품었다…수주액 12.8조 돌파 - MTN 머니투데이방송",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FQlhyd3JVRElSX0dBeUJVSmtZcHVjNTJlWXJ2Y1p3RGpvSnFMcUY5WEZpWUJmMkRGT3dsZUh6WXdQVFo2MHVuemE3MFVfV1pXcEQxYl9QUGF3UnB2ZGV3?oc=5",
+      "source": "MTN 머니투데이방송",
       "published": "2026-11-07T17:00:00+09:00",
       "complexes": [
         13
       ]
     },
     {
-      "title": "삼성물산, 목동13단지 재건축 품었다…수주액 12.8조 돌파 - MTN 머니투데이방송",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FQlhyd3JVRElSX0dBeUJVSmtZcHVjNTJlWXJ2Y1p3RGpvSnFMcUY5WEZpWUJmMkRGT3dsZUh6WXdQVFo2MHVuemE3MFVfV1pXcEQxYl9QUGF3UnB2ZGV3?oc=5",
-      "source": "MTN 머니투데이방송",
+      "title": "삼성물산, 13단지에 깃발… 목동신시가지 첫 진출 - 한국주택경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmcW93NHN0Q0NJR3VCRjZLam9qWUloOGFabjlQT2lHZ1RWUk5kbUJuTF9xTm1INFZSSlFyR0gxQ19LR3JYSlJEMDgyT2RlT0RyUkJLNmZmamx2NHQwVUZHSXVUNWYtUVVm?oc=5",
+      "source": "한국주택경제신문",
       "published": "2026-11-07T17:00:00+09:00",
       "complexes": [
         13
@@ -1063,10 +1168,10 @@
       ]
     },
     {
-      "title": "목동11단지 시공사 경쟁 본격화…IPARK현대산업개발, 사업 역량 시험대 - 이로운넷",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90eVNXWFJIWDBTY1h4cEhpWExrNm1kaXZGcEhUR2dpempSdmQzbVJ5V2dwNTNfOVhzX2s4a2NxbElBOXFfRElZeExGN0NuSGZPTm1LOVByNTQ4OW9sVG90cU9lRms2QQ?oc=5",
-      "source": "이로운넷",
-      "published": "2026-11-06T17:00:00+09:00",
+      "title": "비행기 소음 차단·41층 고층 조망 구현…IPARK현산, 목동 11단지 총력전 [르포] - 땅집고",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EZi10NFNCRWJuYVhpV3ViTFNfN3hKazl3QWlCZnRjYUhRYjE0YVNwYXVfSTVRaERHdklyZ1Y3RnFEOXBOZU9zbzE4RkktSUhLeEVWMjFoS2Vsc0xUdGxJS3BNVFl5eXlLWkd3UFJqRkV4SXd4SnI0dThvTm82aW_SAXNBVV95cUxNQlZvMWh0NHZhRk5KUFY2S2JXYjYxenhJMGRIbTJMdW5jZmVXQkI1S1RKWkZZMF9ERUVJV2Raa29na2JnLU1DM2JxbW1wdU1jQWNtX0RJdlNvVWZMT19Ca3FmSzdDRnVUZWtPYUNsRXZMajNZ?oc=5",
+      "source": "땅집고",
+      "published": "2026-11-05T17:00:00+09:00",
       "complexes": [
         11
       ]
@@ -1081,12 +1186,30 @@
       ]
     },
     {
+      "title": "[목동 수주전, 진짜 전쟁터는 어디④] 3조 '대장주' 7단지…현대·롯데 공들이고 삼성도 관심 - 데일리한국",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80ZWNZYUNFcTd2eGQyYVF6Qnc5dGsyNC1Pc1lJREkyWDlfQzE2ckdyWk1fS0xhdmxONFh6em5EbklPUlBZVlM2Z3dfUUpjTGNiMmN5RWMtRnFDY3otSXJpVXhWMnZuS0ZKWFRwdk44WdIBc0FVX3lxTE9QbEdaNWc5X1Fpalg1ZUM5WDlmbGlCYnVhckNyVUpGNXd2U21jdmtrTmtNQ2M1a0E5dHpfRW84WkJQVTdVcVV1U3B3NkZQWW5fTU1QbEhsc09nTlNLVUw4dVFhU1FWcEVMNW9yUVJSbjBPYTg?oc=5",
+      "source": "데일리한국",
+      "published": "2026-11-04T17:00:00+09:00",
+      "complexes": [
+        7
+      ]
+    },
+    {
       "title": "[11.4] 전세난 소방수 된 재건축 단지…신반포2차 반값 전세, 목동10단지 하락 가속화 - 르데스크",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9taHlUR0dGREl4TUYzMjBjRC1LemFWRklpMWJnMDdVS0JSTGMtOFBsdFZJTl9xVkM3cVBoNHRHTFY2ajRLNlhvVDVuc3ZkYnhIczFzWkt3?oc=5",
       "source": "르데스크",
       "published": "2026-11-04T17:00:00+09:00",
       "complexes": [
         10
+      ]
+    },
+    {
+      "title": "GS건설, 목동9단지 현설 불참 왜? - 증권경제신문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLcm1sT0Z2amVQVGhVSXM4OVRiU3Z6RUw2c1ZrbzhmaDFBV0J1SjM2bkctTzNRS3RyRDRodU5EOVRQREU1cnpMSUZHNG1memZwMmllMlhONnpCUjcycERfMEZiYzJhSVpRRkN6Um95ODI5d9IBdkFVX3lxTFBCX3BZNG1KbDVKc2JPMkZWd2xabWtiQUN0bWZuZlpXOUg5bGZGcWdmeWlSZ3o4M2EyWU50YkVkRzJkb2ZuXzQyQmxHYmJFQ0FDVVpMN2k5VXZOUW9SMFVYMWNTUDFmdUR6aTdwMWdpcTdsUDRtWnc?oc=5",
+      "source": "증권경제신문",
+      "published": "2026-11-03T17:00:00+09:00",
+      "complexes": [
+        9
       ]
     },
     {
@@ -1118,45 +1241,37 @@
       ]
     },
     {
-      "title": "GS건설, 목동9단지 현설 불참 왜? - 증권경제신문",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLcm1sT0Z2amVQVGhVSXM4OVRiU3Z6RUw2c1ZrbzhmaDFBV0J1SjM2bkctTzNRS3RyRDRodU5EOVRQREU1cnpMSUZHNG1memZwMmllMlhONnpCUjcycERfMEZiYzJhSVpRRkN6Um95ODI5d9IBdkFVX3lxTFBCX3BZNG1KbDVKc2JPMkZWd2xabWtiQUN0bWZuZlpXOUg5bGZGcWdmeWlSZ3o4M2EyWU50YkVkRzJkb2ZuXzQyQmxHYmJFQ0FDVVpMN2k5VXZOUW9SMFVYMWNTUDFmdUR6aTdwMWdpcTdsUDRtWnc?oc=5",
-      "source": "증권경제신문",
+      "title": "[현장] IPARK현대산업개발, “목동11단지 랜드마크로 만들 것” - 이코노미톡뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qUlR5M1VRYVYxdmVGN0EwdHRBZVJxQzBZSEZQUktHLTRSNk92eW9mSzhGcE84UVV6bVg2V1FnQ2hoclZreERQaEk0Y1pnT01QWUNINmlCNGVUZVo3Z1RTdUZTMzQtd1NiT3ZTMQ?oc=5",
+      "source": "이코노미톡뉴스",
       "published": "2026-11-03T17:00:00+09:00",
       "complexes": [
-        9
+        11
       ]
     },
     {
-      "title": "“큰 집 가진 게 죄?”···목동 재건축 대형평형 반발에 ‘진통’ - 시사저널e",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CcHpyQS1IMi1RRERZeVc4bWxBQndLOC1OVm9yOEwtRVNCaTJMNFBzNXJTNEV6aG9LNzRQVnVTZmpDOHJVbmk4UW9SWEI4ZnVPNFNxSzRnRlpIUTQzTzE2cFF0UGtIWThDU1BrUEVaWmF6QdIBdkFVX3lxTE9lN0tOcU1FbHFVNk5zcURibGxBOHBNNUVWdWZjR0E2V1dKYjY5eFNnTU5fYjFyUEU4bDlTOHBQVEZZSDZZaDVzT24tcW5ZUHpqZnd6X1UwYVJSRnRHZ1NkNzM2SHVqMmlOclZwbi1MZHR6OFBteWc?oc=5",
-      "source": "시사저널e",
+      "title": "목동 재건축 14개 단지 ‘수주전’ 본격화···‘브랜드 vs 특수설계’ 불꽃 - 이뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lYkhyTHBkNDRxTmJSR0FuenpQUmZja2Z1VHE2RS1jcGQ2ZlBXb29oNmQ2dW5McEd6dWtMOXZBSUhSVC0xLWN1ZFFhMHE1eUI0RS1FY0RVWEl6TGFnTDJiLWVyZmpWUTY4WVo5RF9KRmTSAXRBVV95cUxNY3ZBbzhITjJQcTZxTXM3U29yUktzaUt1dElHa3hXdDc5cTEyNWR4N0I3U0xfMzRTSWxsaXlZQW84aFZMY1phamRtY2dGOEo1NzYtRlU3b3JncC1hdGpwWm0zUldpNThfTi1YOVpGbkJkYkNqcQ?oc=5",
+      "source": "이뉴스투데이",
       "published": "2026-11-02T17:00:00+09:00",
       "complexes": [
-        3
-      ]
-    },
-    {
-      "title": "30조 목동 수주전서 '나홀로 빈손' 포스코이앤씨 브랜드 시험대 - 땅집고",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKM19PTmVwS1lwdWQzemNXc2ptbEdFYTZWR3Vhc3hZSzB3b0tDU3E0QS0yNGhLS3lJLXAwemNQYlJjc1A1QjFRaWdjMGhWOWZYd0lKUGdjcjMwbHp6b3V5Y2l4aEdkNFhvTk5selVsM0swS0NEVWNmaU9hUDlmSGvSAXNBVV95cUxNTk42M3NaMER4R1NzdnJoVERGV1BLaWg0NlF0eDdrS0U0MzRONjZfYjlTV2lEX25DZ3NYNHlNYjFqYzNodlpTUGtHYTNyUHN6YXh0dDJYQUJPSWg4UjByUkFUTFVuOVB5VUJqOURXMDVrdFRN?oc=5",
-      "source": "땅집고",
-      "published": "2026-11-02T17:00:00+09:00",
-      "complexes": [
-        2
-      ]
-    },
-    {
-      "title": "[현장] 목동9단지 재건축 현장설명회에 4개사 참석 - 스마트투데이",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lYmc4TFM5TmpaaTBZc2VKTFhNSmw1TGl4bWJIV0NvNjVSNDJYMnRva2lJeTFBaFZMOXRKRXFLYmVMQW5SYUg2cXBRSHZZaEZKYWxwaTI0eGhxZGE2SVRF?oc=5",
-      "source": "스마트투데이",
-      "published": "2026-11-02T17:00:00+09:00",
-      "complexes": [
-        9
+        2,
+        4
       ]
     },
     {
       "title": "'2.6조' 목동9단지에 삼성물산 등 4개사 집결…GS건설 불참 - 아시아경제",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YeEg2MTNzV0ttYU5VT3FUSUwzeUxvYUM3QjRjWU5tOUFtTEt1UXFaRXdkN2VEbjdtN28yNG4xZWh6aWk0bFVNZmJKWnlYSEM4UWlrQkc3UVo5OWZkQmh1Qw?oc=5",
       "source": "아시아경제",
+      "published": "2026-11-02T17:00:00+09:00",
+      "complexes": [
+        9
+      ]
+    },
+    {
+      "title": "[현장] 목동9단지 재건축 현장설명회에 4개사 참석 - 스마트투데이",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lYmc4TFM5TmpaaTBZc2VKTFhNSmw1TGl4bWJIV0NvNjVSNDJYMnRva2lJeTFBaFZMOXRKRXFLYmVMQW5SYUg2cXBRSHZZaEZKYWxwaTI0eGhxZGE2SVRF?oc=5",
+      "source": "스마트투데이",
       "published": "2026-11-02T17:00:00+09:00",
       "complexes": [
         9
@@ -1208,21 +1323,21 @@
       ]
     },
     {
-      "title": "목동 재건축 14개 단지 ‘수주전’ 본격화···‘브랜드 vs 특수설계’ 불꽃 - 이뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lYkhyTHBkNDRxTmJSR0FuenpQUmZja2Z1VHE2RS1jcGQ2ZlBXb29oNmQ2dW5McEd6dWtMOXZBSUhSVC0xLWN1ZFFhMHE1eUI0RS1FY0RVWEl6TGFnTDJiLWVyZmpWUTY4WVo5RF9KRmTSAXRBVV95cUxNY3ZBbzhITjJQcTZxTXM3U29yUktzaUt1dElHa3hXdDc5cTEyNWR4N0I3U0xfMzRTSWxsaXlZQW84aFZMY1phamRtY2dGOEo1NzYtRlU3b3JncC1hdGpwWm0zUldpNThfTi1YOVpGbkJkYkNqcQ?oc=5",
-      "source": "이뉴스투데이",
-      "published": "2026-11-02T17:00:00+09:00",
-      "complexes": [
-        11
-      ]
-    },
-    {
       "title": "‘2.6조원’ 목동9단지 재건축 시공권 노리는 건설사 윤곽 - 시사오늘",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2NUFRRVg1SEFQd0VybjlLOE9oZzg2WXZYTW45OC1pa1dibks5UXBXN2MyNlM3V2N1bWoySHYtQXlZYkkweUtTWnJBRjNjMUZjRDZDXzNuSE55am8zTDF1VmpoeDAwOGZHVmI0?oc=5",
       "source": "시사오늘",
       "published": "2026-11-02T14:46:15+09:00",
       "complexes": [
         9
+      ]
+    },
+    {
+      "title": "[목동 수주전, 진짜 전쟁터는 어디③] 2단지에 눈독 들이는 롯데·GS…현대·포스코도 '관심' - 데일리한국",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYVXo3NVdFclFaTDdQMmlaazhyemZVVkF0R09pWndtOVdVQ05YaDFKUUhQSl9odzFGUy10UDZ0XzhGX1p1VVE5MFNWOWE1VThFZ24zQnZwOXUzYU5zSUpQemJkNVFtV0FGT2VVb1FRSdIBc0FVX3lxTFA4QWRUVmd3SEZwc2N0eXMzNm55MmhDMlc4ZHFUWXpGQTllR0M1UEwwQzRpczFvTDFYcEppT2loUnZsNUVWV0Z3aXlaeUF3LXpuOVlhbjBXendXMWRydVpOMXlEZmthaWYyXy0yV3VBZzM0aEE?oc=5",
+      "source": "데일리한국",
+      "published": "2026-10-30T16:00:00+09:00",
+      "complexes": [
+        2
       ]
     },
     {
@@ -1245,39 +1360,12 @@
       ]
     },
     {
-      "title": "[르포] “목동 11단지 올인”···IPARK현대산업개발, ‘오감 체험 라운지’ 승부수 - 이뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoZ044cldDQ041U2dXSGkteUlTVlBTLVlTR0dhbUZqWENiYngwQVJoN0FGNDlSM3ZDNnJRNkRXcjNpSUdrbFA3QklqUTM5SmpycEh3SnVBdmdhUjFxamVXTTZ5d1VSNGQ3U0cweUdYeVPSAXRBVV95cUxNM18wMnBPQ2xwZExISTY5Wl9jYnVIUkdJeGc4M2NjdjZUaEdKeTJ6MU9rMk9Nb3dYWVVIM3dOUVhNU245SFQ0aGhvZVBXSGpob2w1ZHRJTE4tUF9Lb29GQk45SFNzNENxZlpqbUhLaFU3Q2g3Zw?oc=5",
-      "source": "이뉴스투데이",
+      "title": "“외곽 아닌 목동의 관문”…IPARK현산, 11단지 ‘온리원’ 승부수 - 뉴스토마토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5za0ZfS2tqdHBfT25tdEVDZzJldW91dE1EQ0xwbUVJTG0zQVNxQmVwaC1BWkcxR2l3cmJyajJOWVB4TWpXdnpPRlp1Z2p6NzJMQXRLc3pyc1RvWlVCbFlCSw?oc=5",
+      "source": "뉴스토마토",
       "published": "2026-10-30T16:00:00+09:00",
       "complexes": [
         11
-      ]
-    },
-    {
-      "title": "목동 재건축 선두 6단지, 비례율 하락에 분담금 우려…조합 내 잡음 - 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPY2ZwbnkyQkFlemRNNG56dFV3OEpSaUkwZWhGTWFlZFN4QTFxZlJwZExQY2RtWDRYcU1QalJ2M2ZpUGg5dkxGdUNzZFZsVGYta1JtWEJWLUM4SC01NXN0NDhSWjIyTEo0d095NWgxemxKRFh4Y2xXedIBeEFVX3lxTFBPY2ZwbnkyQkFlemRNNG56dFV3OEpSaUkwZWhGTWFlZFN4QTFxZlJwZExQY2RtWDRYcU1QalJ2M2ZpUGg5dkxGdUNzZFZsVGYta1JtWEJWLUM4SC01NXN0NDhSWjIyTEo0d095NWgxemxKRFh4Y2xXeQ?oc=5",
-      "source": "뉴시스",
-      "published": "2026-10-29T16:00:00+09:00",
-      "complexes": [
-        6
-      ]
-    },
-    {
-      "title": "1.6조 목동4단지 수주戰…디에이치·오티에르 2파戰 - 경제타임스",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OQWgtR0J1cjZrc2JXSElsSlRGWTJReFBiUmpQLW4xOHJ3b2UxZnB4OEwzTTZRMnVLdDh3bVdvX1N2RDZjcENTazkxMjVUeXFoRzU4?oc=5",
-      "source": "경제타임스",
-      "published": "2026-10-29T16:00:00+09:00",
-      "complexes": [
-        4
-      ]
-    },
-    {
-      "title": "“물러설 곳 없다”···목동 수주 ‘0승’ 대형사들 11·14단지에 '사활' - 시사저널e",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxVk1KdjI5UVdtOGkwdjRVQUNMVWxRM1lUdGpHR1lJS05yNkRkYjV3dlgxbDc3OURiUjdsekJvMEJucEMyWmhWSnpta2NZVjZpODl5emFqUWdHbFFiWU9IZUI0V1pHU2JkTEJWNzNtWFdUZ9IBdkFVX3lxTE81MkN5V0g0Qkw2YWZIeXhrdGR2LVJ5ZVRmNTdfYl9HRVVkSzQxRk9JdFpQMHl1ZnV5bmw4YnRJZ3RSTFpQcFlTNWVOQ1VRSlU1Qkg1Y0JaNHZieXgtYnQ5Q1dvTlkydE85YjhOVDd2eW5VY2RZTEE?oc=5",
-      "source": "시사저널e",
-      "published": "2026-10-29T16:00:00+09:00",
-      "complexes": [
-        14
       ]
     }
   ]

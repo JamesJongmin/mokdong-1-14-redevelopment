@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-19T10:06:35+09:00",
+    "updated_at": "2026-12-20T09:37:46+09:00",
     "data_basis": "공개 보도 기반 잠정 시드값(2026-06). 정비 단계/구조값은 양천구청·서울시 고시문으로 확정 필요.",
     "disclaimer": "추정치·비공식 정보이며 투자 권유가 아닙니다. 분담금·단계·일정은 각 조합/신탁 및 관계기관 공식 자료로 확인하세요.",
     "totals": {
@@ -22,7 +22,7 @@
       "interest": {
         "name": "목동7단지",
         "score": 95,
-        "mentions": 19
+        "mentions": 20
       }
     },
     "weights": {
@@ -44,10 +44,10 @@
     },
     "race_methodology": "레이스=재건축 실제 진행 속도(입주 근접도) 근사치. 건축 통합심의 통과를 사업시행인가 직전 핵심 관문으로 크게 가중하고, 시공사 선정은 단지별 전략에 따라 시기가 크게 달라 속도 대표성이 낮아 소폭만 반영합니다. 통합심의 결과에 따라 시공사 계약·일정이 바뀔 수 있습니다.",
     "at_glance": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "lines": [
         "레이스 선두는 목동6단지(72점) · 건축 통합심의 의결.",
-        "관심도 1위 목동7단지(뉴스 19건) · 사업성 1위 목동12단지(88점).",
+        "관심도 1위 목동7단지(뉴스 20건) · 사업성 1위 목동12단지(88점).",
         "최근 단계 신호: 건축심의 8단지·10단지·14단지, 시공사 선정 8단지.",
         "함의: 초기 인가 관문을 통과하는 단지가 늘며 목동 전반이 본궤도에 오르는 흐름."
       ],
@@ -144,8 +144,8 @@
       "feasibility_type": "균형형",
       "feasibility_score": 78,
       "interest_seed": 70,
-      "interest_score": 52,
-      "news_mentions_30d": 5,
+      "interest_score": 57,
+      "news_mentions_30d": 6,
       "land_share_avg": null,
       "far_current": null,
       "far_planned": 300,
@@ -217,8 +217,8 @@
       "feasibility_type": "균형형",
       "feasibility_score": 76,
       "interest_seed": 64,
-      "interest_score": 45,
-      "news_mentions_30d": 4,
+      "interest_score": 40,
+      "news_mentions_30d": 3,
       "land_share_avg": null,
       "far_current": null,
       "far_planned": 300,
@@ -586,7 +586,7 @@
       "feasibility_score": 81,
       "interest_seed": 88,
       "interest_score": 95,
-      "news_mentions_30d": 19,
+      "news_mentions_30d": 20,
       "land_share_avg": null,
       "far_current": 125,
       "far_planned": null,
@@ -663,7 +663,7 @@
       "feasibility_score": 75,
       "interest_seed": 62,
       "interest_score": 85,
-      "news_mentions_30d": 22,
+      "news_mentions_30d": 21,
       "land_share_avg": null,
       "far_current": null,
       "far_planned": 299.88,
@@ -735,8 +735,8 @@
       "feasibility_type": "균형형",
       "feasibility_score": 69,
       "interest_seed": 64,
-      "interest_score": 35,
-      "news_mentions_30d": 2,
+      "interest_score": 30,
+      "news_mentions_30d": 1,
       "land_share_avg": null,
       "far_current": 138,
       "far_planned": 300,
@@ -806,7 +806,7 @@
       "feasibility_score": 75,
       "interest_seed": 66,
       "interest_score": 86,
-      "news_mentions_30d": 23,
+      "news_mentions_30d": 24,
       "land_share_avg": null,
       "far_current": 127,
       "far_planned": 300,
@@ -1033,8 +1033,8 @@
       "feasibility_type": "균형형",
       "feasibility_score": 53,
       "interest_seed": 66,
-      "interest_score": 26,
-      "news_mentions_30d": 0,
+      "interest_score": 31,
+      "news_mentions_30d": 1,
       "land_share_avg": null,
       "far_current": 159,
       "far_planned": 300,
@@ -1109,7 +1109,7 @@
       "feasibility_score": 66,
       "interest_seed": 75,
       "interest_score": 90,
-      "news_mentions_30d": 19,
+      "news_mentions_30d": 18,
       "land_share_avg": null,
       "far_current": 146,
       "far_planned": 300,
